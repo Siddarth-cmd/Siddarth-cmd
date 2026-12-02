@@ -1,67 +1,99 @@
-<div align="center">
+# Siddarth N
 
-# Siddarth N · Parzival
+`parzival@github` · Computer science student in India · IEEE CSE Student Chapter Club vice chair
 
-Computer science student in India · IEEE CSE Student Chapter Club vice chair
+**[Live Portfolio](https://siddarth-cmd.github.io/portfolio/)** · [LinkedIn](https://www.linkedin.com/in/siddarth-n-7b8b63226/) · [Email](mailto:siddarthn673@gmail.com)
 
-Pick a rooftop to explore a project.
+## Developer console
 
-<a href="https://siddarth-cmd.github.io/portfolio/#carbon-x"><img src="./rooftops/carbon-x.png" width="24%" alt="Explore CARBON X"></a><a href="https://siddarth-cmd.github.io/portfolio/#stockpulse"><img src="./rooftops/stockpulse.png" width="24%" alt="Explore STOCKPULSE"></a><a href="https://siddarth-cmd.github.io/portfolio/#nexora-copilot"><img src="./rooftops/nexora-copilot.png" width="24%" alt="Explore NEXORA"></a><a href="https://siddarth-cmd.github.io/portfolio/#billbol"><img src="./rooftops/billbol.png" width="24%" alt="Explore BILLBOL"></a>
+```text
+parzival@github:~$ whoami
+I build web apps and prototype with sensors and microcontrollers.
+Currently learning how to deploy and run what I build.
+```
 
-**[Explore my portfolio](https://siddarth-cmd.github.io/portfolio/)** · [LinkedIn](https://www.linkedin.com/in/siddarth-n-7b8b63226/) · [Email](mailto:siddarthn673@gmail.com)
-
-</div>
-
-## Featured projects
+Expand a command to see its output.
 
 <details open>
-<summary><strong>BillBol</strong> · Inside a voice-first garage</summary>
+<summary><code>ls projects/</code> · Browse my builds</summary>
 
+<br>
 
-A mechanic can describe a scooter repair in Hinglish, review the parts and labour on a job card, and send the rider an itemized invoice. BillBol asks for missing details before the mechanic confirms the bill.
+<details>
+<summary><code>cat billbol</code> · Turn spoken repair notes into an invoice</summary>
 
-**Stack** · Next.js, TypeScript, Supabase, Groq  
-[Try BillBol](https://bill-bol.vercel.app/) · [Explore the code](https://github.com/Siddarth-cmd/BillBol)
+A mechanic describes a scooter repair in Hinglish. BillBol records the parts and labour on a job card, asks about missing details, and generates an itemized invoice after confirmation.
+
+`Next.js` `TypeScript` `Supabase` `Groq`
+
+[Try BillBol](https://bill-bol.vercel.app/) · [Source code](https://github.com/Siddarth-cmd/BillBol)
 
 </details>
 
 <details>
-<summary><strong>TimberByte</strong> · Inside a tree-cutting detector</summary>
+<summary><code>cat timberbyte</code> · Trace a tree-cutting alert</summary>
 
+An MPU6050 measures motion and the ESP32 evaluates it for signs of tree cutting. GPS adds the location and Firebase carries the alert.
 
-Our prototype uses an MPU6050 motion sensor and an ESP32 to detect signs of tree cutting. GPS supplies the location and Firebase carries the alert.
+`ESP32` `MPU6050` `GPS` `Firebase`
 
-**Hardware and services** · ESP32, MPU6050, GPS, Firebase  
-[See TimberByte](https://siddarth-cmd.github.io/portfolio/#timberbyte) · [Competition photos](https://siddarth-cmd.github.io/portfolio/#achievements)
+[See the prototype](https://siddarth-cmd.github.io/portfolio/#timberbyte)
 
 </details>
 
-### More software
+<details>
+<summary><code>cat carbon-x</code> · Follow a campus sustainability mission</summary>
 
-- **[Carbon X](https://github.com/Siddarth-cmd/Carbon-X)** turns campus sustainability activities into missions. Students submit proof and earn points after review. [Visit Carbon X](https://carbon-x-snowy.vercel.app/)
-- **[StockPulse](https://github.com/Siddarth-cmd/stock-dashboard)** lets you follow stocks and see what an investment would have returned using historical prices. [Open the dashboard](https://stock-dashboard-steel-ten.vercel.app/)
-- **[Nexora Copilot](https://github.com/Siddarth-cmd/nexora-copilot)** helps students prepare for placements. Its PDF résumé parser separates sections such as education for review.
+Students submit proof of an activity such as taking the bus or recycling. A verifier reviews the proof before the student earns points.
 
-## Recognition and leadership
+[Visit Carbon X](https://carbon-x-snowy.vercel.app/) · [Source code](https://github.com/Siddarth-cmd/Carbon-X)
 
-- **VISAI International Project Competition 2026** — Our TimberByte team earned third prize in the Life on Land category.
-- **TiE Global Pitch Competition 2026** — We presented our working TimberByte prototype at the Mysuru chapter finals.
-- **IEEE CSE Student Chapter Club** — As vice chair, I support the chair and help coordinate chapter activities.
+</details>
+
+<details>
+<summary><code>cat stockpulse</code> · Test an investment against historical prices</summary>
+
+Track a watchlist, compare technical indicators, and see how a hypothetical investment would have performed using historical prices.
+
+[Open StockPulse](https://stock-dashboard-steel-ten.vercel.app/) · [Source code](https://github.com/Siddarth-cmd/stock-dashboard)
+
+</details>
+
+<details>
+<summary><code>cat nexora</code> · See how a résumé gets parsed</summary>
+
+Nexora Copilot helps students prepare for placements. Its parser reads a PDF résumé and organizes the extracted text into sections such as education.
+
+[Source code](https://github.com/Siddarth-cmd/nexora-copilot)
+
+</details>
+
+</details>
+
+<details>
+<summary><code>cat milestones.md</code> · Competitions and IEEE</summary>
+
+- **VISAI International Project Competition 2026** · Our TimberByte team earned third prize in the Life on Land category.
+- **TiE Global Pitch Competition 2026** · We presented our working TimberByte prototype at the Mysuru chapter finals.
+- **IEEE CSE Student Chapter Club** · As vice chair, I support the chair and help coordinate chapter activities.
 
 [See the competition photos](https://siddarth-cmd.github.io/portfolio/#achievements)
 
-## At my desk
-
-I practice data structures and algorithms in Java. My cloud and DevOps learning path starts with Linux and Docker, then moves to CI/CD, AWS, Kubernetes, and Terraform. On the hardware side, I've also built an automatic plant watering system with an ESP32.
-
-## GitHub activity
+</details>
 
 <details>
-<summary>View my streak and contributions</summary>
+<summary><code>cat learning.md</code> · What I’m working on</summary>
 
-![Siddarth's GitHub streak](https://streak-stats.demolab.com?user=Siddarth-cmd&theme=chartreuse-dark&hide_border=true)
+I practice data structures and algorithms in Java. My cloud and DevOps learning path starts with Linux and Docker, then moves to CI/CD, AWS, Kubernetes, and Terraform. I’ve also built an automatic plant watering system with an ESP32.
 
-![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Siddarth-cmd&theme=github-compact)
+</details>
+
+<details>
+<summary><code>git log --oneline</code> · GitHub activity</summary>
+
+![GitHub contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=Siddarth-cmd&theme=github-compact)
+
+![GitHub streak](https://streak-stats.demolab.com?user=Siddarth-cmd&theme=chartreuse-dark&hide_border=true)
 
 ![Contribution snake animation](https://raw.githubusercontent.com/Siddarth-cmd/Siddarth-cmd/output/github-contribution-grid-snake.svg)
 
