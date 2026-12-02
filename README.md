@@ -10,19 +10,27 @@ Computer science student in India · IEEE CSE Student Chapter Club vice chair
 
 </div>
 
-## What I build
-
-I build web apps and experiment with electronics. Two problems I've worked on are how a mechanic can record a repair with both hands busy, and how a sensor can detect when a tree is being cut. I'm also learning how to deploy and run the software I write.
-
 ## Featured projects
 
-| Project | What it does |
-| --- | --- |
-| **[BillBol](https://github.com/Siddarth-cmd/BillBol)** | Turns a mechanic's spoken Hinglish repair notes into a job card and an itemized invoice. [Try BillBol](https://bill-bol.vercel.app/) |
-| **[TimberByte](https://siddarth-cmd.github.io/portfolio/#timberbyte)** | Uses an ESP32, an MPU6050 motion sensor, GPS, and Firebase to detect and report tree cutting. |
-| **[Carbon X](https://github.com/Siddarth-cmd/Carbon-X)** | Students submit proof of a campus sustainability mission. A verifier reviews the submission before awarding points. [Visit Carbon X](https://carbon-x-snowy.vercel.app/) |
-| **[StockPulse](https://github.com/Siddarth-cmd/stock-dashboard)** | Combines a stock watchlist, technical indicators, and an investment simulator using historical prices. [Open the dashboard](https://stock-dashboard-steel-ten.vercel.app/) |
-| **[Nexora Copilot](https://github.com/Siddarth-cmd/nexora-copilot)** | Helps students prepare for placements. Its résumé parser reads a PDF and organizes the text into sections such as education. |
+### BillBol · Voice-first garage billing
+
+A mechanic can describe a scooter repair in Hinglish, review the parts and labour on a job card, and send the rider an itemized invoice. BillBol asks for missing details before the mechanic confirms the bill.
+
+**Stack** · Next.js, TypeScript, Supabase, Groq  
+[Try BillBol](https://bill-bol.vercel.app/) · [Explore the code](https://github.com/Siddarth-cmd/BillBol)
+
+### TimberByte · Tree-cutting detection
+
+Our prototype uses an MPU6050 motion sensor and an ESP32 to detect signs of tree cutting. GPS supplies the location and Firebase carries the alert.
+
+**Hardware and services** · ESP32, MPU6050, GPS, Firebase  
+[See TimberByte](https://siddarth-cmd.github.io/portfolio/#timberbyte) · [Competition photos](https://siddarth-cmd.github.io/portfolio/#achievements)
+
+### More software
+
+- **[Carbon X](https://github.com/Siddarth-cmd/Carbon-X)** turns campus sustainability activities into missions. Students submit proof and earn points after review. [Visit Carbon X](https://carbon-x-snowy.vercel.app/)
+- **[StockPulse](https://github.com/Siddarth-cmd/stock-dashboard)** lets you follow stocks and see what an investment would have returned using historical prices. [Open the dashboard](https://stock-dashboard-steel-ten.vercel.app/)
+- **[Nexora Copilot](https://github.com/Siddarth-cmd/nexora-copilot)** helps students prepare for placements. Its PDF résumé parser separates sections such as education for review.
 
 ## Recognition and leadership
 
