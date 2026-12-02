@@ -1,10 +1,12 @@
 <div align="center">
 
-<img src="./banner.png" width="100%" alt="Siddarth N's profile banner">
-
-# Siddarth N
+# Siddarth N · Parzival
 
 Computer science student in India · IEEE CSE Student Chapter Club vice chair
+
+Pick a rooftop to explore a project.
+
+<a href="https://siddarth-cmd.github.io/portfolio/#carbon-x"><img src="./rooftops/carbon-x.png" width="24%" alt="Explore CARBON X"></a><a href="https://siddarth-cmd.github.io/portfolio/#stockpulse"><img src="./rooftops/stockpulse.png" width="24%" alt="Explore STOCKPULSE"></a><a href="https://siddarth-cmd.github.io/portfolio/#nexora-copilot"><img src="./rooftops/nexora-copilot.png" width="24%" alt="Explore NEXORA"></a><a href="https://siddarth-cmd.github.io/portfolio/#billbol"><img src="./rooftops/billbol.png" width="24%" alt="Explore BILLBOL"></a>
 
 **[Explore my portfolio](https://siddarth-cmd.github.io/portfolio/)** · [LinkedIn](https://www.linkedin.com/in/siddarth-n-7b8b63226/) · [Email](mailto:siddarthn673@gmail.com)
 
@@ -12,19 +14,27 @@ Computer science student in India · IEEE CSE Student Chapter Club vice chair
 
 ## Featured projects
 
-### BillBol · Voice-first garage billing
+<details open>
+<summary><strong>BillBol</strong> · Inside a voice-first garage</summary>
+
 
 A mechanic can describe a scooter repair in Hinglish, review the parts and labour on a job card, and send the rider an itemized invoice. BillBol asks for missing details before the mechanic confirms the bill.
 
 **Stack** · Next.js, TypeScript, Supabase, Groq  
 [Try BillBol](https://bill-bol.vercel.app/) · [Explore the code](https://github.com/Siddarth-cmd/BillBol)
 
-### TimberByte · Tree-cutting detection
+</details>
+
+<details>
+<summary><strong>TimberByte</strong> · Inside a tree-cutting detector</summary>
+
 
 Our prototype uses an MPU6050 motion sensor and an ESP32 to detect signs of tree cutting. GPS supplies the location and Firebase carries the alert.
 
 **Hardware and services** · ESP32, MPU6050, GPS, Firebase  
 [See TimberByte](https://siddarth-cmd.github.io/portfolio/#timberbyte) · [Competition photos](https://siddarth-cmd.github.io/portfolio/#achievements)
+
+</details>
 
 ### More software
 
